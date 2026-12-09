@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+lmfit
+pymc
+arviz
+scikit-learn
+diptest
+openpyxl
+jupyter
